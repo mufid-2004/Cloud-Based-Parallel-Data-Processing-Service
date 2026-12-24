@@ -1,0 +1,162 @@
+[
+    {
+        "customer_id": 1,
+        "name": "Ahmed",
+        "age": 25,
+        "monthly_spending": 150,
+        "visits": 5,
+        "purchased": 1
+    },
+    {
+        "customer_id": 2,
+        "name": "Sara",
+        "age": 30,
+        "monthly_spending": 200,
+        "visits": 8,
+        "purchased": 1
+    },
+    {
+        "customer_id": 3,
+        "name": "Omar",
+        "age": 22,
+        "monthly_spending": 90,
+        "visits": 3,
+        "purchased": 0
+    },
+    {
+        "customer_id": 4,
+        "name": "Lina",
+        "age": 28,
+        "monthly_spending": 175,
+        "visits": 6,
+        "purchased": 1
+    },
+    {
+        "customer_id": 5,
+        "name": "Khaled",
+        "age": 35,
+        "monthly_spending": 250,
+        "visits": 10,
+        "purchased": 1
+    },
+    {
+        "customer_id": 6,
+        "name": "Mona",
+        "age": 27,
+        "monthly_spending": 130,
+        "visits": 4,
+        "purchased": 0
+    },
+    {
+        "customer_id": 7,
+        "name": "Yousef",
+        "age": 40,
+        "monthly_spending": 300,
+        "visits": 12,
+        "purchased": 1
+    },
+    {
+        "customer_id": 8,
+        "name": "Nour",
+        "age": 24,
+        "monthly_spending": 110,
+        "visits": 3,
+        "purchased": 0
+    },
+    {
+        "customer_id": 9,
+        "name": "Ali",
+        "age": 32,
+        "monthly_spending": 220,
+        "visits": 7,
+        "purchased": 1
+    },
+    {
+        "customer_id": 10,
+        "name": "Huda",
+        "age": 29,
+        "monthly_spending": 180,
+        "visits": 6,
+        "purchased": 1
+    },
+    {
+        "customer_id": 11,
+        "name": "Samir",
+        "age": null,
+        "monthly_spending": 160,
+        "visits": 5,
+        "purchased": 0
+    },
+    {
+        "customer_id": 12,
+        "name": "Rana",
+        "age": 26,
+        "monthly_spending": null,
+        "visits": 4,
+        "purchased": 1
+    },
+    {
+        "customer_id": 13,
+        "name": "Tamer",
+        "age": 31,
+        "monthly_spending": 210,
+        "visits": null,
+        "purchased": 1
+    },
+    {
+        "customer_id": 14,
+        "name": "Dina",
+        "age": 23,
+        "monthly_spending": 95,
+        "visits": 3,
+        "purchased": 0
+    },
+    {
+        "customer_id": 15,
+        "name": "Ahmed",
+        "age": 25,
+        "monthly_spending": 150,
+        "visits": 5,
+        "purchased": 1
+    },
+    {
+        "customer_id": 16,
+        "name": "Salma",
+        "age": 150,
+        "monthly_spending": 190,
+        "visits": 6,
+        "purchased": 1
+    },
+    {
+        "customer_id": 17,
+        "name": "Majed",
+        "age": 28,
+        "monthly_spending": -50,
+        "visits": 4,
+        "purchased": 0
+    },
+    {
+        "customer_id": 18,
+        "name": "Rami",
+        "age": 34,
+        "monthly_spending": 240,
+        "visits": 9,
+        "purchased": 1
+    },
+    {
+        "customer_id": 19,
+        "name": "Farah",
+        "age": 27,
+        "monthly_spending": 140,
+        "visits": 5,
+        "purchased": 0
+    },
+    {
+        "customer_id": 20,
+        "name": "Basel",
+        "age": 29,
+        "monthly_spending": 185,
+        "visits": 6,
+        "purchased": 1
+    }
+]

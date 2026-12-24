@@ -1,0 +1,36 @@
+﻿# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+
+# Local outputs
+output/
+
+# Backup files
+Backup/
+
+# Offline installation packages
+wheels/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+firebase-key.json
+*-firebase-adminsdk-*.json
+
+# Keep sample datasets in data/
+# data/
